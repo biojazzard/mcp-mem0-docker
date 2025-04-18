@@ -1,4 +1,4 @@
-# MCP-Mem0: Long-Term Memory for AI Agents
+# MCP-Mem0-docker: Long-Term Memory for AI Agents
 
 ## Goals
 
@@ -12,6 +12,8 @@
 - Enhance your AI's capabilities with persistent memory storage.
 
 ## Features
+
+Based on [mem0.ai](https://mem0.ai/)
 
 Provides 4 tools for managing long-term memory:
 
@@ -76,6 +78,8 @@ Best way to develop or tweak around is to go to Fast Start section and run the s
 
    ```bash
    pip install uv
+   uv venv .venv
+   .venv\Scripts\activate
    ```
 
 2. Install dependencies:

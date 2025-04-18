@@ -1,0 +1,5 @@
+httpx>=0.28.1
+mcp[cli]>=1.4.0
+mem0ai>=0.1.88
+vecs>=0.4.5
+ollama>=0.1.6

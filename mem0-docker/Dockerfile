@@ -1,5 +1,10 @@
 FROM python:3.12-slim
 
+# Labels for better container management
+LABEL maintainer="Alfredo Llanos <alfredo@1un.es>"
+LABEL version="1.0"
+LABEL description="MCP server container with uv"
+
 ARG PORT=8050
 
 WORKDIR /app

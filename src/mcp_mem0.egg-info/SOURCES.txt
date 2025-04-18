@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+src/main.py
+src/utils.py
+src/mcp_mem0.egg-info/PKG-INFO
+src/mcp_mem0.egg-info/SOURCES.txt
+src/mcp_mem0.egg-info/dependency_links.txt
+src/mcp_mem0.egg-info/requires.txt
+src/mcp_mem0.egg-info/top_level.txt
+tests/test_mcp_server.py
+tests/test_utils.py
