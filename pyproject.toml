@@ -1,0 +1,23 @@
+[project]
+name = "mcp-mem0"
+version = "0.1.5"
+description = "MCP server for integrating long term memory into AI agents with Mem0"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+    "mcp[cli]>=1.4.0",
+    "mem0ai>=0.1.88",
+    "vecs>=0.4.5",
+    "ollama>=0.1.6"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_functions = "test_*"
+asyncio_mode = "auto"
+
+[tool.coverage.run]
+source = ["src"]
+omit = ["tests/*"]

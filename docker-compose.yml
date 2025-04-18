@@ -1,0 +1,35 @@
+version: '3.8'
+
+services:
+  mem0-postgres:
+    build:
+      context: .
+      dockerfile: ./mem0-postgres-docker/Dockerfile
+    env_file:
+      - ./mem0-postgres-docker/.env
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+  mcp-mem0:
+    build:
+      context: .
+      dockerfile: mem0-docker/Dockerfile
+    ports:
+      - "8050:8050"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    environment:
+      - OLLAMA_HOST=host.docker.internal
+      - OLLAMA_PORT=11434
+      - LLM_BASE_URL=http://host.docker.internal:11434
+      - DATABASE_URL=postgresql://postgres:postgres@host.docker.internal:5432/db
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

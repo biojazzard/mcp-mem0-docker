@@ -1,0 +1,14 @@
+.env
+.env.deepseek
+venv
+.venv
+__pycache__
+mem0_mcp.egg-info
+.python-version
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+.hypothesis/
