@@ -1,3 +1,5 @@
+
+
 # MCP-Mem0-docker: Long-Term Memory for AI Agents
 
 ## Goals
@@ -20,7 +22,7 @@ Provides 4 tools for managing long-term memory:
 1. **`memory_save`**: Store any information in long-term memory.
 2. **`memory_get_all`**: Retrieve stored memories in contextual format.
 3. **`memory_search`**: Find Memories using semantic search
-4. **`memory_delete`**: Delete memories by searching an specific.
+4. **`memory_delete`**: Delete memories by searching for a specific memory.
 
 ## Prerequisites
 
